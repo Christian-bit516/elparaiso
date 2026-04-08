@@ -92,23 +92,23 @@
                                 <div class="text-center mb-2">
                                     <h1 class="mb-1">Habitación</h1>
                                 </div>
-                                <div class="col-12">
+                        <div class="col-12 col-md-6 mb-1">
                                     <label class="form-label">Numero de Habitación</label>
                                     <input type="text" name="room_number" class="form-control" placeholder="Numero de Habitación" autofocus data-msg="" disabled />
                                 </div>
-                                <div class="col-12">
+                        <div class="col-12 col-md-6 mb-1">
                                     <label class="form-label">Tipo de Habitación</label>
                                     <input type="text" name="type_name" id="type_name" class="form-control" placeholder="Tipo de Habitación" autofocus data-msg="" disabled />
                                 </div>
-                                <div class="col-12">
+                        <div class="col-12 col-md-6 mb-1">
                                     <label class="form-label">Límite de Personas</label>
                                     <input type="text" name="person_limit" class="form-control" placeholder="Límite de Personas" data-msg="" disabled />
                                 </div>
-                                <div class="col-12">
+                        <div class="col-12 col-md-6 mb-1">
                                     <label class="form-label">Tipo de Cama</label>
                                     <input type="text" name="bed_type" class="form-control" placeholder="Tipo de Cama" data-msg="" disabled />
                                 </div>
-                                <div class="col-12">
+                        <div class="col-12 col-md-6 mb-1">
                                     <label class="form-label">Estado</label>
                                     <select name="room_status" class="form-select" id="room_status_reservation" required>
                                         <option value="0" selected>
@@ -127,7 +127,7 @@
 -->
                                     </select>
                                 </div>
-                                <div class="col-12">
+                        <div class="col-12 col-md-6 mb-1">
                                     <label class="form-label">Tipo de Documento</label>
                                     <select class="form-select" id="client_document_type" required>
                                         <option value="0" selected disabled>
@@ -141,11 +141,11 @@
                                         </option>
                                     </select>
                                 </div>
-<div class="col-12 mb-1">
+<div class="col-12 col-md-6 mb-1">
     <label class="form-label">Número de Documento</label>
     <input type="text" name="document_number" class="form-control mb-1" id="document_number_reservation" placeholder="Ingrese número de documento" required>
     
-    <div class="d-flex gap-1">
+    <div class="d-flex gap-1 flex-wrap">
         <button type="button" class="btn btn-info text-white flex-grow-1" id="btn_buscar_bd">
             <i class="fa fa-database"></i> Consultar BD
         </button>
@@ -156,25 +156,26 @@
 </div>
 
 
-                                <div class="col-12" id="searchForm">
+                                <div class="col-12 col-md-6 mb-1" id="searchForm">
     <label>Cliente:</label>
     <select class="form-select select2 mb-1 opcionesSelect" name="id_guest" id="id_guest" required>
         <option value="">Seleccionar un resultado</option>
     </select>
 </div>
 
-                                <div class="col-12">
+                                <div class="col-12 col-md-6 mb-1">
                                     <label class="form-label">Fecha de Inicio</label>
-                                    <input type="date" name="checkin_date" class="form-control" id="fechaInicio" required />                                </div>
-                                <div class="col-12">
+                            <input type="date" name="checkin_date" class="form-control" id="fechaInicio" required />
+                        </div>
+                        <div class="col-12 col-md-6 mb-1">
                                     <label class="form-label">Hora de Inicio</label>
                                     <input type="time" name="checkin_time" class="form-control" id="horaInicio" data-msg="" required />
                                 </div>
-                                <div class="col-12 checkout_date">
+                        <div class="col-12 col-md-6 mb-1 checkout_date">
                                     <label class="form-label">Fecha de Termino</label>
                                     <input type="date" name="checkout_date" class="form-control" id="fechaFin"/>                       
                                 </div>
-                                <div class="col-12 checkout_time">
+                        <div class="col-12 col-md-6 mb-1 checkout_time">
                                     <label class="form-label">Hora de Termino</label>
                                     <input type="time" name="checkout_time" class="form-control" id="horaFin" data-msg="" />
                                 </div>
@@ -199,11 +200,11 @@
                                         </tbody>
                                     </table>
                                 </div> -->
-                                <div class="pre_payment">
+                        <div class="col-12 col-md-6 mb-1 pre_payment">
                                     <label class="form-label">Monto Total</label>
                                     <input type="text" name="payment_room" class="form-control" data-msg="">
                                 </div>
-                                <div class="all_payment">
+                        <div class="col-12 col-md-6 mb-1 all_payment">
                                     <label class="form-label d-flex pt-1 gap-1">Pago adelantado</label>
                                     <input type="text" name="pre_payment" class="form-control" data-msg="" id="pre_payment" value="0.00">
                                 </div>
@@ -252,7 +253,7 @@
                                 <div class="text-center mb-2">
                                     <h1 class="mb-1 mt-4">Huespéd</h1>
                                 </div>
-                                <div class="col-12">
+                        <div class="col-12 col-md-6 mb-1">
                                     <label class="form-label">Tipo de Documento</label>
                                     <select name="document_type" class="form-select" id="client_document" required>
                                         <option value="0" selected>
@@ -266,26 +267,26 @@
                                         </option>
                                     </select>
                                 </div>
-                                <div class="col-12">
+                        <div class="col-12 col-md-6 mb-1">
                                     <label class="form-label">Numero de Documento</label>
                                     <input type="text" name="document_number" class="form-control" placeholder="Busca el numero de documento" data-msg="" id="document_number" required />
                                 </div>
                                 <div class="col-12">
                                     <button class="btn btn-primary mt-2 me-2 mb-2" id="buscar_huesped">Consultar</button>
                                 </div>
-                                <div class="col-12" id="div_nombre">
+                        <div class="col-12 col-md-6 mb-1" id="div_nombre">
                                     <label class="form-label" for="nombre">Nombre</label>
                                     <input type="text" name="first_names" class="form-control" placeholder="Nombre" id="nombre" />
                                 </div>
-                                <div class="col-12" id="div_apellido">
+                        <div class="col-12 col-md-6 mb-1" id="div_apellido">
                                     <label class="form-label">Apellido</label>
                                     <input type="text" name="last_names" class="form-control" placeholder="Apellido" data-msg="" id="apellido" />
                                 </div>
-                                <div class="col-12">
+                        <div class="col-12 col-md-6 mb-1">
                                     <label class="form-label">Dirección</label>
                                     <input type="text" name="address" class="form-control" placeholder="Dirección" data-msg="" id="direccion" />
                                 </div>
-                                <div class="col-12" id="div_razon_social">
+                        <div class="col-12 col-md-6 mb-1" id="div_razon_social">
                                     <label class="form-label">Razón Social</label>
                                     <input type="text" name="company_name" class="form-control" placeholder="Razón Social" data-msg="" id="razon_social" />
                                 </div>

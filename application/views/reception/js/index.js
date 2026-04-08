@@ -20,7 +20,7 @@ function generateRoomCardHTML(row) {
   const isReservedOrOccupied = room_status === "Reservado" || isOccupied;
   const btnDisabled = room_status === "Libre" && "hidden";
   const btnDisabled2 = (room_status === "Ocupado" || room_status === "Reservado") ? "hidden" : "";   //variable nueva para ocultar la llave
-  const btnDisabled3 = room_status === "Limpieza" ? "hidden" : ";"
+  const btnDisabled3 = room_status === "Limpieza" ? "hidden" : "";
 
 
   const btnTimerHTML = `<button class="btn bg-light text-dark btn-icon btn-md btn_timer" data-process-key="${id_room}">
@@ -42,7 +42,7 @@ function generateRoomCardHTML(row) {
 
 //Se agrego la variable btnDisabled2 en la linea 49
 
-  return `<div class="card text-light" style="width: 18rem; background:${bgClass}; border-radius: 10px;">
+  return `<div class="card text-light" style="width: 100%; max-width: 18rem; background:${bgClass}; border-radius: 10px;">
 
               <div class="card-body">
 
@@ -444,7 +444,7 @@ function update_state(form) {
 
       } else if(data.status === "ERROR"){
 
-        Function.toast_message("error", data.msg || "error al actualizar la reserva", "error");
+        functions.toast_message("error", data.msg || "error al actualizar la reserva", "error");
 
         $("#btn_remove_reservation").prop("disabled", false);
 

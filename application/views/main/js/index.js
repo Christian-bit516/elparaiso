@@ -1,4 +1,3 @@
-
 // -- Functions
 $('.main-loading').addClass('hidden-loading');
 
@@ -84,7 +83,7 @@ document.addEventListener('DOMContentLoaded', ()=>{
 
 var processedNotifications = {};
 
-// Show notifications
+// Show notifications (VERSIÓN CORREGIDA Y RESPONSIVA)
 function get_notifications() {
     let icon, bg_class;
     $.ajax({
@@ -95,19 +94,19 @@ function get_notifications() {
         cache: false,
         success: function (data){
             const elements = data.data;
-            // functions.toast_message(data.type, data.msg, data.status);
             for(const element of elements){
 
                 let notificationKey = element.date_notification + element.time_notification + element.type + element.id_reservation;
 
-                element.status_notification == "New" ? contNewNotification++ : ' ';
+                element.status_notification == "New" ? contNewNotification++ : '';
 
+                // Asignar Iconos (Tamaño ajustado a 20x20)
                 if(element.type == "Limpieza"){ 
-                    (icon = `<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-key avatar-icon"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"></path></svg>`,
-                    bg_class = `bg-light-success`)
+                    icon = `<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-key"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"></path></svg>`;
+                    bg_class = `bg-light-success`;
                 }else{
-                    (icon = `<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-log-out avatar-icon"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>`,
-                    bg_class = `bg-light-danger`);
+                    icon = `<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-log-out"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>`;
+                    bg_class = `bg-light-danger`;
                 }
 
                 const currentTime = new Date();
@@ -120,37 +119,30 @@ function get_notifications() {
                 if (!processedNotifications[notificationKey]) {
                     processedNotifications[notificationKey] = true;
                     
+                    // HTML Refactorizado: Alineación perfecta, sin deformarse y con hover
+                    let notificationHTML = `
+                        <a class="d-flex" href="javascript:void(0)">
+                            <div class="list-item d-flex align-items-start w-100 px-1 py-50">
+                                <div class="me-1 d-flex flex-column align-items-center flex-shrink-0">
+                                    <div class="avatar ${bg_class} m-0">
+                                        <div class="avatar-content">${icon}</div>
+                                    </div>
+                                    ${element.status_notification == "New" ? `<div class="rounded-pill bg-primary mt-50 indicatorNew" style="width: 8px; height: 8px;"></div>` : ''}
+                                </div>
+                                <div class="list-item-body flex-grow-1">
+                                    <p class="media-heading mb-0"><span class="fw-bolder">Habitación ${element.room_number}.</span></p>
+                                    <small class="notification-text text-muted">${element.type == 'Finalizando' ? 'Finalizará ' + reservation_day + ' a las ' + showFinalization(element.sku_notification, "t") : 'Necesita limpieza'}.</small>
+                                    <small class="d-block notification-text text-muted mt-50" style="font-size: 0.75rem;"> Hace ${calculateTime(element.date_notification + " " + element.time_notification)}</small>
+                                </div>
+                            </div>
+                        </a>
+                    `;
+
+                    // Insertar en la lista correspondiente
                     if(element.status_notification == "New"){
-                        $('#' + notification_day + '-notification-list').prepend(`
-                            <div class="list-item d-flex align-items-start">
-                                <div class="me-1">
-                                    <div class="avatar ${bg_class}">
-                                        <div class="avatar-content">${icon}</div>
-                                    </div>
-                                    ${element.status_notification == "New" ? `<div class="rounded-pill bg-primary mx-auto mt-1 indicatorNew" style="width: 5px; height: 5px"></div>` : ' '}
-                                </div>
-                                <div class="list-item-body flex-grow-1">
-                                    <p class="media-heading"><span class="fw-bolder">Habitación ${element.room_number}.</span></p>
-                                    <small class="notification-text">${element.type == 'Finalizando' ? 'Finalizará ' + reservation_day + ' a las ' + showFinalization(element.sku_notification, "t") : 'Necesita limpieza'}.</small>
-                                    <small class="d-block notification-text fw-light lh-lg" style="color: #8888; font-size: 12px; margin: 5px 0 0 0"> Hace ${calculateTime(element.date_notification + " " + element.time_notification)} </small>
-                                </div>
-                            </div>
-                        `);
+                        $('#' + notification_day + '-notification-list').prepend(notificationHTML);
                     }else{
-                        $('#' + notification_day + '-notification-list').append(`
-                            <div class="list-item d-flex align-items-start">
-                                <div class="me-1">
-                                    <div class="avatar ${bg_class}">
-                                        <div class="avatar-content">${icon}</div>
-                                    </div>
-                                </div>
-                                <div class="list-item-body flex-grow-1">
-                                    <p class="media-heading"><span class="fw-bolder">Habitación ${element.room_number}.</span></p>
-                                    <small class="notification-text">${element.type == 'Finalizando' ? 'Finalizará ' + reservation_day +  ' a las ' + showFinalization(element.sku_notification, "t")  : 'Necesita limpieza'}.</small>
-                                    <small class="d-block notification-text fw-light lh-lg" style="color: #8888; font-size: 12px; margin: 5px 0 0 0"> Hace ${calculateTime(element.date_notification + " " + element.time_notification)}</small>
-                                </div>
-                            </div>
-                        `);
+                        $('#' + notification_day + '-notification-list').append(notificationHTML);
                     }
                 }
             }
@@ -390,4 +382,3 @@ function notificationRequirement(){
     }
     })
 }
-

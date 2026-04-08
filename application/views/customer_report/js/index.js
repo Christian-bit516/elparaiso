@@ -8,22 +8,23 @@ function listar() {
     destroy_datatable();
 
     $("#tbllistado").DataTable({
-        dom: 'Bfrtip',
+        // Clases de Bootstrap 5 para alinear los botones y el buscador
+        dom: '<"d-flex justify-content-between align-items-center flex-wrap mb-1"Bf>rt<"d-flex justify-content-between align-items-center mt-1"ip>',
         buttons: [
             {
                 extend: 'copy',
-                text: '<i class="fas fa-copy"></i>',
-                className: 'btn btn-primary'
+                text: '<i class="fas fa-copy"></i> Copiar',
+                className: 'btn btn-primary btn-sm'
             },
             {
                 extend: 'excel',
-                text: '<i class="fas fa-file-excel"></i>',
-                className: 'btn btn-success'
+                text: '<i class="fas fa-file-excel"></i> Excel',
+                className: 'btn btn-success btn-sm'
             },
             {
                 extend: 'pdf',
-                text: '<i class="fas fa-file-pdf"></i>',
-                className: 'btn btn-danger'
+                text: '<i class="fas fa-file-pdf"></i> PDF',
+                className: 'btn btn-danger btn-sm'
             }
         ],
         "ajax": {
@@ -62,6 +63,7 @@ function listar() {
             { "data": "address" },
             { 
                 "data": "status",
+                "className": "text-center",
                 "render": function(data) {
                     if (data == 1) {
                         return '<span class="badge bg-success">Activo</span>';
@@ -74,9 +76,11 @@ function listar() {
         "language": {
             "url": "//cdn.datatables.net/plug-ins/1.10.24/i18n/Spanish.json"
         },
-        "responsive": true,
+        // ¡LA SOLUCIÓN ESTÁ AQUÍ!
+        "responsive": false, // Evita que DataTables oculte las columnas
+        "scrollX": true,     // Fuerza la aparición de la barra de desplazamiento horizontal
         "pageLength": 25,
-        "order": [[1, "asc"]],
+        "order": [[0, "asc"]],
         "processing": true,
         "serverSide": false
     });

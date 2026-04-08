@@ -26,6 +26,8 @@ function load_datatable() {
                 alert("Error al cargar datos.");
             },
         },
+        responsive: true,
+        scrollX: true,
         columns: [
             { data: "id_income_products" },
             { data: "name" },
@@ -54,11 +56,11 @@ function load_datatable() {
                     let switchColor = estado == "2" ? "bg-success" : "bg-warning"; 
 
                     return `
-                        <div class="d-flex align-items-center justify-content-center">
-                            <div class="form-check form-switch">
+                        <div class="d-flex align-items-center justify-content-center gap-1">
+                            <div class="form-check form-switch mb-0">
                                 <input class="form-check-input switch-status ${switchColor}" type="checkbox" ${checked} data-id="${row.id_income_products}">
                             </div>
-                            <button class="btn btn-sm btn-primary btn_details ms-2" data-process-key="${row.id_income_products}">
+                            <button class="btn btn-sm btn-primary btn_details" data-process-key="${row.id_income_products}">
                                 ${feather.icons["eye"].toSvg({ class: "font-small-3" })}
                             </button>
                         </div>`;

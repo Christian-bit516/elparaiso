@@ -18,6 +18,8 @@ function load_datatable() {
             url: BASE_URL + 'task_control/get_task_control',
             cache: false,
         },
+        responsive: true,
+        scrollX: true,
         columns: [
             { "data": "entry_date" },
             { "data": "start_date" },
@@ -31,21 +33,21 @@ function load_datatable() {
                 class: 'center',
                 render: function (data, type, row) {
                     return (
+                        '<div class="d-flex align-items-center justify-content-center gap-1">' +
                         // Botón para agregar un proceso de desarrollo
                         '<button class="btn btn-sm btn-success btn-round btn-icon btn_add_process" data-process-key="' + row.id + '">' +
                         feather.icons['refresh-cw'].toSvg({ class: 'font-small-4' }) + 
                         '</button>' +
-                        ' ' +
                         // Botón para editar
                         '<button class="btn btn-sm btn-danger btn-round btn-icon btn_update" data-bs-toggle="modal" data-bs-target="#update_service_modal" data-process-key="' + row.id_task_control + '">' +
                         feather.icons['edit'].toSvg({ class: 'font-small-4' }) + // Ícono de edición
                         '</button>' +
-                        ' '+
 
                         // Botón para funcionalidad relacionada con carrito o compra
                         '<button class="btn btn-sm btn-success btn-round btn-icon btn_cart" data-process-key="' + row.id_task_control + '">' +
                         feather.icons['shopping-cart'].toSvg({ class: 'font-small-4' }) + // Ícono de carrito
-                        '</button>'
+                        '</button>' +
+                        '</div>'
                     );
                 }
             },            

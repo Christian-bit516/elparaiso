@@ -140,11 +140,18 @@
                                 <div class="badge rounded-pill badge-light-primary mx-1"><span id="new-notifications-count">0</span> Nuevos</div>
                             </div>
                         </li>
-                        <li class="scrollable-container media-list p-1" id="notification-list">
-                            <span class="">Hoy</span> <hr style="margin: 5px 0 5px 0;">
+                       <li class="scrollable-container media-list p-1" id="notification-list">
+                            <div class="d-flex align-items-center mt-50 mb-50">
+                                <span class="fw-bolder text-muted me-1 font-small-3 text-uppercase">Hoy</span>
+                                <hr class="flex-grow-1 m-0">
+                            </div>
                             <div class="media-list pb-1" id="today-notification-list">
                             </div>
-                            <span class="">Anteriores</span> <hr style="margin: 5px 0 5px 0;">
+                            
+                            <div class="d-flex align-items-center mt-1 mb-50">
+                                <span class="fw-bolder text-muted me-1 font-small-3 text-uppercase">Anteriores</span>
+                                <hr class="flex-grow-1 m-0">
+                            </div>
                             <div class="media-list pb-1" id="previous-notification-list">
                             </div>
                         </li>
