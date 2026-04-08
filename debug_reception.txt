@@ -1,0 +1,67 @@
+Datos enviados: Array
+(
+    [id_client] => GABRIEL EFRAIN HUAMANI CARHUAPOMA
+    [id_voucher_type] => 1
+    [series] => REC
+    [number_serial] => 1770327703
+    [expiration_date] => 2026-02-05
+    [id_payment_type] => 1
+    [id_payment_shape] => 1
+    [total] => 0
+    [subtotal] => 0
+    [igv] => 0
+    [status] => 1
+)
+Datos enviados: Array
+(
+    [id_client] => GABRIEL EFRAIN HUAMANI CARHUAPOMA
+    [sale_date] => 2026-02-05 16:49:54
+    [series] => REC
+    [number_serial] => 1770328194
+    [expiration_date] => 2026-02-05
+    [id_voucher_type] => 1
+    [id_payment_type] => 1
+    [id_payment_shape] => 1
+    [status] => 1
+)
+ERROR SQL: No se pudo conectar a la DBDatos enviados: Array
+(
+    [id_client] => GABRIEL EFRAIN HUAMANI CARHUAPOMA
+    [sale_date] => 2026-02-05 16:53:40
+    [series] => REC
+    [number_serial] => 1770328420
+    [expiration_date] => 2026-02-05
+    [id_voucher_type] => 1
+    [id_payment_type] => 1
+    [id_payment_shape] => 1
+    [status] => 1
+)
+Datos enviados: Array
+(
+    [id_client] => GABRIEL EFRAIN HUAMANI CARHUAPOMA
+    [sale_date] => 2026-02-05 16:58:19
+    [series] => REC
+    [number_serial] => 1770328699
+    [expiration_date] => 2026-02-05
+    [id_voucher_type] => 1
+    [id_payment_type] => 1
+    [id_payment_shape] => 1
+    [status] => 1
+)
+ERROR PDO: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`db_gliese`.`income_products`, CONSTRAINT `FK_SALES_CLIENT` FOREIGN KEY (`id_client`) REFERENCES `clients` (`id`))
+ERROR PDO: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: 'GABRIEL EFRAIN HUAMANI CARHUAPOMA' for column 'id_client' at row 1
+ERROR PDO: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: 'GABRIEL EFRAIN HUAMANI CARHUAPOMA' for column 'id_client' at row 1
+ERROR PDO: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: 'GABRIEL EFRAIN HUAMANI CARHUAPOMA' for column 'id_client' at row 1
+ERROR PDO: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: 'GABRIEL EFRAIN HUAMANI CARHUAPOMA' for column 'id_client' at row 1
+ERROR PDO: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: 'GABRIEL EFRAIN HUAMANI CARHUAPOMA' for column 'id_client' at row 1
+ERROR PDO: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: 'GABRIEL EFRAIN HUAMANI CARHUAPOMA' for column 'id_client' at row 1
+ERROR PDO: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: 'GABRIEL EFRAIN HUAMANI CARHUAPOMA' for column 'id_client' at row 1
+ERROR PDO: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: 'GABRIEL EFRAIN HUAMANI CARHUAPOMA' for column 'id_client' at row 1
+ERROR PDO: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: 'GABRIEL EFRAIN HUAMANI CARHUAPOMA' for column 'id_client' at row 1
+ERROR PDO: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: 'GABRIEL EFRAIN HUAMANI CARHUAPOMA' for column 'id_client' at row 1
+ERROR PDO: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: 'GABRIEL EFRAIN HUAMANI CARHUAPOMA' for column 'id_client' at row 1
+ERROR PDO: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: 'GABRIEL EFRAIN HUAMANI CARHUAPOMA' for column 'id_client' at row 1
+ERROR PDO: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`db_gliese`.`income_products`, CONSTRAINT `FK_SALES_CLIENT` FOREIGN KEY (`id_client`) REFERENCES `clients` (`id`))
+ERROR PDO: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`db_gliese`.`income_products`, CONSTRAINT `FK_SALES_CLIENT` FOREIGN KEY (`id_client`) REFERENCES `clients` (`id`))
+ERROR PDO: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`db_gliese`.`income_products`, CONSTRAINT `FK_SALES_CLIENT` FOREIGN KEY (`id_client`) REFERENCES `clients` (`id`))
+ERROR PDO: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`db_gliese`.`income_products`, CONSTRAINT `FK_SALES_CLIENT` FOREIGN KEY (`id_client`) REFERENCES `clients` (`id`))

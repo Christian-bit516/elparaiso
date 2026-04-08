@@ -1,0 +1,411 @@
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 1
+    [id_payment_type] => 3
+    [id_payment_shape] => 1
+    [series] => AAAA0001
+    [number_serial] => F5UF6UF6
+    [expiration_date] => 2025-03-10
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 2
+    [id_payment_type] => 4
+    [id_payment_shape] => 1
+    [series] => AAAA0005
+    [number_serial] => A2S12S21
+    [expiration_date] => 2025-03-10
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 1
+    [id_payment_type] => 1
+    [id_payment_shape] => 1
+    [series] => 123
+    [number_serial] => 123
+    [expiration_date] => 2025-03-12
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 2
+    [id_payment_type] => 1
+    [id_payment_shape] => 1
+    [series] => 123
+    [number_serial] => 123
+    [expiration_date] => 2025-03-22
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 1
+    [id_payment_type] => 1
+    [id_payment_shape] => 1
+    [series] => 123
+    [number_serial] => 123
+    [expiration_date] => 2025-03-14
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 1
+    [id_payment_type] => 1
+    [id_payment_shape] => 1
+    [series] => 123
+    [number_serial] => 123
+    [expiration_date] => 2025-03-21
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 1
+    [id_payment_type] => 1
+    [id_payment_shape] => 1
+    [series] => 123
+    [number_serial] => 123
+    [expiration_date] => 2025-03-21
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 1
+    [id_payment_type] => 1
+    [id_payment_shape] => 1
+    [series] => 123
+    [number_serial] => 123
+    [expiration_date] => 2025-03-14
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 1
+    [id_payment_type] => 1
+    [id_payment_shape] => 1
+    [series] => 1234
+    [number_serial] => 1234
+    [expiration_date] => 2025-03-14
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 1
+    [id_payment_type] => 1
+    [id_payment_shape] => 1
+    [series] => 123
+    [number_serial] => 123
+    [expiration_date] => 2025-03-20
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 1
+    [id_payment_type] => 1
+    [id_payment_shape] => 1
+    [series] => 123
+    [number_serial] => 123
+    [expiration_date] => 2025-03-11
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 1
+    [id_payment_type] => 7
+    [id_payment_shape] => 1
+    [series] => 789
+    [number_serial] => 789
+    [expiration_date] => 2025-03-21
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 2
+    [id_payment_type] => 3
+    [id_payment_shape] => 2
+    [series] => 123
+    [number_serial] => 123
+    [expiration_date] => 2025-03-29
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 2
+    [id_payment_type] => 2
+    [id_payment_shape] => 1
+    [series] => 123
+    [number_serial] => 1234
+    [expiration_date] => 2025-03-27
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 1
+    [id_payment_type] => 3
+    [id_payment_shape] => 1
+    [series] => 1234
+    [number_serial] => 1234
+    [expiration_date] => 2025-03-28
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 2
+    [id_payment_type] => 1
+    [id_payment_shape] => 1
+    [series] => 123
+    [number_serial] => 1234
+    [expiration_date] => 2025-03-14
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 2
+    [id_payment_type] => 4
+    [id_payment_shape] => 1
+    [series] => 
+    [number_serial] => 
+    [expiration_date] => 2025-03-20
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 2
+    [id_payment_type] => 4
+    [id_payment_shape] => 1
+    [series] => 123
+    [number_serial] => 1234
+    [expiration_date] => 2025-03-20
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 1
+    [id_payment_type] => 1
+    [id_payment_shape] => 1
+    [series] => 123
+    [number_serial] => 123
+    [expiration_date] => 2025-03-02
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 1
+    [id_payment_type] => 1
+    [id_payment_shape] => 1
+    [series] => 123456
+    [number_serial] => 123456
+    [expiration_date] => 2025-03-14
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 8
+    [id_payment_type] => 2
+    [id_payment_shape] => 1
+    [series] => 123456
+    [number_serial] => 123456
+    [expiration_date] => 2025-03-22
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 1
+    [id_payment_type] => 1
+    [id_payment_shape] => 1
+    [series] => 123456
+    [number_serial] => 123456
+    [expiration_date] => 2025-03-11
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 2
+    [id_payment_type] => 2
+    [id_payment_shape] => 1
+    [series] => 123456
+    [number_serial] => 123456
+    [expiration_date] => 2025-03-14
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 8
+    [id_payment_type] => 9
+    [id_payment_shape] => 2
+    [series] => 00000
+    [number_serial] => 00000
+    [expiration_date] => 2025-03-25
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 8
+    [id_payment_type] => 6
+    [id_payment_shape] => 2
+    [series] => 12345698
+    [number_serial] => 12345698
+    [expiration_date] => 2025-03-27
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 2
+    [id_payment_type] => 2
+    [id_payment_shape] => 1
+    [series] => 00000
+    [number_serial] => 12345698
+    [expiration_date] => 2025-03-27
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 1
+    [id_payment_type] => 1
+    [id_payment_shape] => 1
+    [series] =>  B00001
+    [number_serial] => 0123456
+    [expiration_date] => 2025-03-13
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 1
+    [id_payment_type] => 1
+    [id_payment_shape] => 1
+    [series] => B0002
+    [number_serial] => 123456
+    [expiration_date] => 2025-03-13
+)
+Array
+(
+    [id_client] => 2
+    [id_voucher_type] => 2
+    [id_payment_type] => 8
+    [id_payment_shape] => 1
+    [series] => B002
+    [number_serial] => 1234
+    [expiration_date] => 2025-03-14
+)
+Array
+(
+    [id_client] => 2
+    [id_voucher_type] => 2
+    [id_payment_type] => 8
+    [id_payment_shape] => 1
+    [series] => B0001
+    [number_serial] => 12345678
+    [expiration_date] => 2025-03-14
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 1
+    [id_payment_type] => 4
+    [id_payment_shape] => 2
+    [series] => F001
+    [number_serial] => 12345699
+    [expiration_date] => 2025-03-15
+)
+Array
+(
+    [id_client] => 2
+    [id_voucher_type] => 2
+    [id_payment_type] => 8
+    [id_payment_shape] => 2
+    [series] => B0001
+    [number_serial] => 12345678
+    [expiration_date] => 2025-03-19
+)
+Array
+(
+    [id_client] => 2
+    [id_voucher_type] => 2
+    [id_payment_type] => 8
+    [id_payment_shape] => 2
+    [series] => 12345698
+    [number_serial] => 12345698
+    [expiration_date] => 2025-03-27
+)
+Array
+(
+    [id_client] => 1
+    [id_voucher_type] => 1
+    [id_payment_type] => 4
+    [id_payment_shape] => 2
+    [series] => F001
+    [number_serial] => 000001
+    [expiration_date] => 2025-03-19
+)
+Array
+(
+    [id_client] => 2
+    [id_voucher_type] => 2
+    [id_payment_type] => 8
+    [id_payment_shape] => 2
+    [series] => B0002
+    [number_serial] => 41234567
+    [expiration_date] => 2025-03-15
+)
+Array
+(
+    [id_client] => 2
+    [id_voucher_type] => 2
+    [id_payment_type] => 3
+    [id_payment_shape] => 1
+    [series] => B001
+    [number_serial] => 00000001
+    [expiration_date] => 2025-03-12
+)
+Array
+(
+    [id_client] => 2
+    [id_voucher_type] => 1
+    [id_payment_type] => 1
+    [id_payment_shape] => 1
+    [series] => F001
+    [number_serial] => 00000008
+    [expiration_date] => 2025-03-25
+)
+Array
+(
+    [id_client] => 2
+    [id_voucher_type] => 1
+    [id_payment_type] => 4
+    [id_payment_shape] => 2
+    [series] => 
+    [number_serial] => 
+    [expiration_date] => 2025-10-30
+)
+Array
+(
+    [id_client] => 2
+    [id_voucher_type] => 1
+    [id_payment_type] => 4
+    [id_payment_shape] => 2
+    [series] => xd
+    [number_serial] => xdxdxd
+    [expiration_date] => 2025-10-30
+)
+ERROR SQL: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: 'GABRIEL EFRAIN HUAMANI CARHUAPOMA' for column 'id_client' at row 1
+ERROR SQL: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: 'GABRIEL EFRAIN HUAMANI CARHUAPOMA' for column 'id_client' at row 1
+ERROR SQL: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+ERROR SQL: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+ERROR SQL: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+ERROR SQL: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+ERROR SQL: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+ERROR SQL: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+ERROR SQL: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+ERROR SQL: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+ERROR SQL: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+ERROR SQL: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+Array
+(
+    [id_client] => 
+    [id_voucher_type] => 
+    [id_payment_shape] => 
+    [series] => 
+    [number_serial] => 
+    [expiration_date] => 
+)
